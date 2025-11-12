@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>شركة التلاحم العربي المحدود لاستراد المواد الكهربائية و المنزلية  - الوكيل الرسمي لـ JVC</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* {margin:0; padding:0; box-sizing:border-box;}
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  scroll-behavior: smooth;
+  display: flex;
+}
+
+/* الشريط الجانبي */
+.sidebar {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: 200px;
+  height: 100%;
+  background: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 60px;
+  z-index: 100;
+}
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  margin: 20px 0;
+  font-weight: 600;
+  font-size: 18px;
+  width: 100%;
+  text-align: center;
+  padding: 12px 0;
+  transition: background 0.3s, transform 0.3s;
+}
+.sidebar a:hover {
+  background: #e60012;
+  transform: scale(1.05);
+  border-radius: 10px;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+  margin-right: 200px; /* نفس عرض الشريط الجانبي */
+  padding: 0;
+  width: calc(100% - 200px);
+}
+
+/* Header عصري */
+header {
+  background: linear-gradient(135deg, #e60012, #ff8c4d);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  position: relative;
+}
+header h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  animation: fadeInDown 1s ease-out;
+}
+header p {
+  font-size: 20px;
+  animation: fadeIn 2s ease-out;
+}
+
+/* Sections */
+section {
+  padding: 80px 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+section h2 {
+  color: #e60012;
+  font-size: 32px;
+  margin-bottom: 25px;
+  position: relative;
+}
+section h2::after {
+  content:'';
+  width: 60px;
+  height: 4px;
+  background: #e60012;
+  display: block;
+  margin: 10px auto 0;
+  border-radius:2px;
+}
+
+/* Products عصري */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+.product {
+  background: linear-gradient(145deg, #fff, #ffecec);
+  border-radius: 20px;
+  padding:15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+.product:hover {
+  transform: translateY(-15px) rotate(-1deg);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+.product img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+.product:hover img {transform: scale(1.1);}
+.product h3 {
+  margin-top:15px;
+  font-size:20px;
+  color:#e60012;
+}
+
+/* Contact & Social */
+.contact-info p { margin:10px 0; font-size:16px;}
+.contact-info a { color:#e60012; text-decoration:none; font-weight:600;}
+.social {
+  margin-top:25px;
+  display:flex;
+  justify-content:center;
+}
+.social a {
+  width:50px; height:50px;
+  margin:0 10px;
+  background:white;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.social a:hover {
+  transform: scale(1.3) rotate(5deg);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+.social a img {width:25px; height:25px;}
+
+/* Footer عصري */
+footer {
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% {opacity:0; transform: translateY(-50px);}
+  100% {opacity:1; transform:translateY(0);}
+}
+@keyframes fadeIn {
+  0% {opacity:0;}
+  100% {opacity:1;}
+}
+</style>
+</head>
+<body>
+
+<div class="sidebar">
+  <a href="#home">الرئيسية</a>
+  <a href="#about">من نحن</a>
+  <a href="#products">منتجاتنا</a>
+  <a href="#contact">تواصل معنا</a>
+</div>
+
+<div class="main-content">
+  <header>
+    <h1> شركة التلاحم العربي المحدود لاستراد المواد الكهربائية و المنزلية</h1>
+    <p>الوكيل الرسمي لشركة JVC في ليبيا</p>
+  </header>
+
+  <section id="home">
+    <h2 > مرحبًا بكم في شركة التلاحم العربي المحدود لاستراد المواد الكهربائية و المنزلية </h2>
+    <p>نحن نقدم أحدث الأجهزة الإلكترونية بجودة عالمية وخدمة مميزة في السوق الليبي.</p>
+  </section>
+
+  <section id="about">
+    <h2>من نحن</h2>
+    <p>شركة التلاحم العربي المحدود  تأسست لتكون الوكيل الحصري لشركة JVC في ليبيا، وهدفنا توفير منتجات أصلية بجودة عالية وخدمة ممتازة.</p>
+
+
+
+    </section>
+
+  <section id="products">
+    <h2>منتجاتنا</h2>
+    <div class="products">
+      <div class="product">
+        <img src="TV.jpg" alt="JVC TV">
+        <h3>شاشات JVC</h3>
+      </div>
+      <div class="product">
+        <img src="DVD.jpg" alt="JVC Speaker">
+        <h3>سماعات JVC</h3>
+      </div>
+     
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معنا</h2>
+    <div class="contact-info">
+      <p>📍 العنوان: طرابلس –  حي الأثار - غوط الشعال</p>
+      <p>📞 الهاتف: <a href="tel:+218920000774" dir="ltr">+218920000774</a></p>
+      <p>📧 البريد الإلكتروني: <a href="mailto:atlahmalrbyalmhdwd">info@ATLAHOMalrbyalmhdwd.com</a></p>
+    </div>
+    <div class="social">
+      <a href="https://wa.me/+218920000774" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+      </a>
+     
+    </div>
+  </section>
+
+  <footer>
+    <p > © 2025 شركة التلاحم العربي المحدود لاستراد المواد الكهربائية و المنزلية - جميع الحقوق محفوظة</p>
+  </footer>
+</div>
+
+</body>
+</html>
